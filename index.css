@@ -1,0 +1,26 @@
+
+.container{
+    width: 500px;
+    height: 500px;
+    border: 3px solid black;
+    background-image: url(./assets/balayya.avif);
+    background-repeat: no-repeat;
+    /* background-position: top right; */
+    /* background-position: bottom left; */
+    /* background-position: bottom right; */
+    background-size: cover;
+    /* background-size: contain; */
+    background-position: center;
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+.para{
+    display: none;
+}
+
+.container:hover>.para {
+    display: block;
+    color: red;
+    
+}
